@@ -1,7 +1,7 @@
 # Tesamorelin (20 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/tesamorelin-20-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-23T21:09:22+00:00
+- Scraped: 2026-11-30T22:19:53+00:00
 
 ## Dosing & Reconstitution Guide
 

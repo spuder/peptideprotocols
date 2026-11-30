@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/selank-10-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-23T21:08:03+00:00",
+  "scraped_at": "2026-11-30T22:18:34+00:00",
   "peptide": "Selank Dosage",
   "vial_size_text": "10 mg Vial",
   "vial_size_mg": 10.0,
@@ -109,5 +109,5 @@
       "category": "References"
     }
   ],
-  "content_hash": "2b595c274f9811c9"
+  "content_hash": "7916171a8e6add99"
 }

@@ -1,7 +1,7 @@
 # Mazdutide (5 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/mazdutide-5-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-23T21:06:26+00:00
+- Scraped: 2026-11-30T22:16:59+00:00
 
 ## Dosing & Reconstitution Guide
 

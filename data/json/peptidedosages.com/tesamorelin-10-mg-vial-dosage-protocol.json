@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/tesamorelin-10-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-23T21:09:18+00:00",
+  "scraped_at": "2026-11-30T22:19:48+00:00",
   "peptide": "Tesamorelin",
   "vial_size_text": "10 mg Vial",
   "vial_size_mg": 10.0,
@@ -64,5 +64,5 @@
     }
   ],
   "references": [],
-  "content_hash": "b5015c3a06542afa"
+  "content_hash": "9ecae6d53bb7e3cc"
 }

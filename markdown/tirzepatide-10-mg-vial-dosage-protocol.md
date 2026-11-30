@@ -1,7 +1,7 @@
 # Tirzepatide (10 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/tirzepatide-10-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-23T21:09:43+00:00
+- Scraped: 2026-11-30T22:20:14+00:00
 
 ## Dosing & Reconstitution Guide
 
