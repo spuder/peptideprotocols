@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/cjc-1295-no-dac-5-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:14:57+00:00",
+  "scraped_at": "2026-12-07T22:40:58+00:00",
   "peptide": "CJC-1295 NO DAC",
   "vial_size_text": "5 mg Vial",
   "vial_size_mg": 5.0,
@@ -64,5 +64,5 @@
     }
   ],
   "references": [],
-  "content_hash": "069515303731b688"
+  "content_hash": "26a469722e5cfdaa"
 }

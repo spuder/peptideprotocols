@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/semaglutide-20-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:18:49+00:00",
+  "scraped_at": "2026-12-07T22:44:54+00:00",
   "peptide": "Semaglutide",
   "vial_size_text": "20 mg Vial",
   "vial_size_mg": 20.0,
@@ -48,5 +48,5 @@
     }
   ],
   "references": [],
-  "content_hash": "48dc061a25129743"
+  "content_hash": "0fa2a211b5fab65e"
 }

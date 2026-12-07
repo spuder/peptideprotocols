@@ -1,7 +1,7 @@
 # GHRP-6 (2 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/ghrp-6-2-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:15:46+00:00
+- Scraped: 2026-12-07T22:41:49+00:00
 
 ## Dosing & Reconstitution Guide
 

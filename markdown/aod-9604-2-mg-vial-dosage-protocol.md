@@ -1,7 +1,7 @@
 # AOD-9604 (2 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/aod-9604-2-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:14:04+00:00
+- Scraped: 2026-12-07T22:40:05+00:00
 
 ## Dosing & Reconstitution Guide
 

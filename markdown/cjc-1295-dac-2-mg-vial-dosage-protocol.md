@@ -1,7 +1,7 @@
 # CJC-1295 DAC (2 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/cjc-1295-dac-2-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:14:49+00:00
+- Scraped: 2026-12-07T22:40:50+00:00
 
 ## Dosing & Reconstitution Guide
 

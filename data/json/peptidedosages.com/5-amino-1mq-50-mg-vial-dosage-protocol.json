@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/5-amino-1mq-50-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:13:45+00:00",
+  "scraped_at": "2026-12-07T22:39:47+00:00",
   "peptide": "5-Amino-1MQ",
   "vial_size_text": "50 mg Vial",
   "vial_size_mg": 50.0,
@@ -64,5 +64,5 @@
     }
   ],
   "references": [],
-  "content_hash": "e2acb95a30912255"
+  "content_hash": "53da5655d675aa96"
 }

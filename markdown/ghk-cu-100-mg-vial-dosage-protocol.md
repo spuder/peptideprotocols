@@ -1,7 +1,7 @@
 # GHK-Cu (100 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/ghk-cu-100-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:15:23+00:00
+- Scraped: 2026-12-07T22:41:25+00:00
 
 ## Dosing & Reconstitution Guide
 

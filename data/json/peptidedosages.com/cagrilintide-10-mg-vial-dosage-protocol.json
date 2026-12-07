@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/cagrilintide-10-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:14:26+00:00",
+  "scraped_at": "2026-12-07T22:40:27+00:00",
   "peptide": "Cagrilintide",
   "vial_size_text": "10 mg Vial",
   "vial_size_mg": 10.0,
@@ -219,5 +219,5 @@
       "category": "References"
     }
   ],
-  "content_hash": "78c17a624acb6743"
+  "content_hash": "9272b3b26285757b"
 }

@@ -1,7 +1,7 @@
 # IGF-1 LR3 (1 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/igf-1-lr3-1-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:16:17+00:00
+- Scraped: 2026-12-07T22:42:19+00:00
 
 ## Dosing & Reconstitution Guide
 

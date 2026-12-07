@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/adamax-10-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:13:50+00:00",
+  "scraped_at": "2026-12-07T22:39:51+00:00",
   "peptide": "Adamax",
   "vial_size_text": "10 mg Vial",
   "vial_size_mg": 10.0,
@@ -64,5 +64,5 @@
     }
   ],
   "references": [],
-  "content_hash": "0960f28f1b9ac518"
+  "content_hash": "60c6fcd1d12d2e1b"
 }

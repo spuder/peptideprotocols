@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/pnc-27-30-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:18:05+00:00",
+  "scraped_at": "2026-12-07T22:44:08+00:00",
   "peptide": "PNC-27",
   "vial_size_text": "30 mg Vial",
   "vial_size_mg": 30.0,
@@ -64,5 +64,5 @@
     }
   ],
   "references": [],
-  "content_hash": "d05a7f2d531ce40d"
+  "content_hash": "55d4749278e5c7d0"
 }

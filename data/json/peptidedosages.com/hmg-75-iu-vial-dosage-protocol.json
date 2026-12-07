@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/hmg-75-iu-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:16:13+00:00",
+  "scraped_at": "2026-12-07T22:42:15+00:00",
   "peptide": "HMG",
   "vial_size_text": "0.15 mg / 75 IU Vial",
   "vial_size_mg": 0.15,
@@ -48,5 +48,5 @@
     }
   ],
   "references": [],
-  "content_hash": "3371403afffb59ad"
+  "content_hash": "dfa297a457983627"
 }

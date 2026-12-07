@@ -1,7 +1,7 @@
 # Sermorelin (10 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/sermorelin-10-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:19:06+00:00
+- Scraped: 2026-12-07T22:45:11+00:00
 
 ## Dosing & Reconstitution Guide
 

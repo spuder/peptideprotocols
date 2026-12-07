@@ -1,7 +1,7 @@
 # Semaglutide (20 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/semaglutide-20-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:18:49+00:00
+- Scraped: 2026-12-07T22:44:54+00:00
 
 ## Dosing & Reconstitution Guide
 

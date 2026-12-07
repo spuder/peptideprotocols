@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/vesugen-20-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:20:32+00:00",
+  "scraped_at": "2026-12-07T22:46:40+00:00",
   "peptide": "Vesugen",
   "vial_size_text": "Lys-Glu-Asp)(20 mg Vial",
   "vial_size_mg": 20.0,
@@ -64,5 +64,5 @@
     }
   ],
   "references": [],
-  "content_hash": "be00f5caabcf1ae2"
+  "content_hash": "5340a9e063331156"
 }

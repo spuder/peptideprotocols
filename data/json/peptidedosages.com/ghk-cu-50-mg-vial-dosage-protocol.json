@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/ghk-cu-50-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:15:27+00:00",
+  "scraped_at": "2026-12-07T22:41:29+00:00",
   "peptide": "GHK-Cu",
   "vial_size_text": "50 mg Vial",
   "vial_size_mg": 50.0,
@@ -88,5 +88,5 @@
     }
   ],
   "references": [],
-  "content_hash": "5af694baaed261f7"
+  "content_hash": "ba9ca9551e511bdc"
 }

@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/cjc-1295-dac-2-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:14:49+00:00",
+  "scraped_at": "2026-12-07T22:40:50+00:00",
   "peptide": "CJC-1295 DAC",
   "vial_size_text": "2 mg Vial",
   "vial_size_mg": 2.0,
@@ -48,5 +48,5 @@
     }
   ],
   "references": [],
-  "content_hash": "4592e73fe61124ec"
+  "content_hash": "961d4a049f5aa9f7"
 }

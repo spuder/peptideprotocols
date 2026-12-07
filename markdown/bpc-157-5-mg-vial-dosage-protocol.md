@@ -1,7 +1,7 @@
 # BPC-157 (5 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/bpc-157-5-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:14:22+00:00
+- Scraped: 2026-12-07T22:40:22+00:00
 
 ## Dosing & Reconstitution Guide
 

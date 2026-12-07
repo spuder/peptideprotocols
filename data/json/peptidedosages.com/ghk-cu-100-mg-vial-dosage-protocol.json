@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/ghk-cu-100-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:15:23+00:00",
+  "scraped_at": "2026-12-07T22:41:25+00:00",
   "peptide": "GHK-Cu",
   "vial_size_text": "100 mg Vial",
   "vial_size_mg": 100.0,
@@ -88,5 +88,5 @@
     }
   ],
   "references": [],
-  "content_hash": "38472ef0dc579a3d"
+  "content_hash": "7c958afea2dbcd56"
 }

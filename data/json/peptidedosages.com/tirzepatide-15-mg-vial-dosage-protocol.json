@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/tirzepatide-15-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:20:19+00:00",
+  "scraped_at": "2026-12-07T22:46:27+00:00",
   "peptide": "Tirzepatide",
   "vial_size_text": "15 mg Vial",
   "vial_size_mg": 15.0,
@@ -48,5 +48,5 @@
     }
   ],
   "references": [],
-  "content_hash": "efbb620a9c1fc574"
+  "content_hash": "d524c12c6967eeba"
 }

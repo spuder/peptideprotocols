@@ -1,7 +1,7 @@
 # Cortagen (20 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/cortagen-20-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:15:01+00:00
+- Scraped: 2026-12-07T22:41:04+00:00
 
 ## Dosing & Reconstitution Guide
 

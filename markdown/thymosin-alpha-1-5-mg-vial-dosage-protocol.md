@@ -1,7 +1,7 @@
 # Thymosin Alpha-1 (5 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/thymosin-alpha-1-5-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:20:10+00:00
+- Scraped: 2026-12-07T22:46:19+00:00
 
 ## Dosing & Reconstitution Guide
 

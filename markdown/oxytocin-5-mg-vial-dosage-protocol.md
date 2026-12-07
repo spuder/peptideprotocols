@@ -1,7 +1,7 @@
 # Oxytocin (5 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/oxytocin-5-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:17:47+00:00
+- Scraped: 2026-12-07T22:43:48+00:00
 
 ## Dosing & Reconstitution Guide
 

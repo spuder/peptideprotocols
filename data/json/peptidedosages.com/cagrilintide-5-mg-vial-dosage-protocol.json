@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/cagrilintide-5-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:14:30+00:00",
+  "scraped_at": "2026-12-07T22:40:31+00:00",
   "peptide": "Cagrilintide",
   "vial_size_text": "5 mg Vial",
   "vial_size_mg": 5.0,
@@ -219,5 +219,5 @@
       "category": "References"
     }
   ],
-  "content_hash": "6f70fccd17960369"
+  "content_hash": "7b113d9360900bfe"
 }

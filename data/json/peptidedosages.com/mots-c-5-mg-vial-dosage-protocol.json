@@ -1,7 +1,7 @@
 {
   "source_url": "https://peptidedosages.com/single-peptide-dosages/mots-c-5-mg-vial-dosage-protocol/",
   "domain": "peptidedosages.com",
-  "scraped_at": "2026-11-30T22:17:25+00:00",
+  "scraped_at": "2026-12-07T22:43:24+00:00",
   "peptide": "MOTS-C",
   "vial_size_text": "5 mg Vial",
   "vial_size_mg": 5.0,
@@ -109,5 +109,5 @@
     }
   ],
   "references": [],
-  "content_hash": "3385897d8c48069f"
+  "content_hash": "76dc9d88eb80c205"
 }

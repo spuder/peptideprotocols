@@ -1,7 +1,7 @@
 # CJC-1295 NO DAC (5 mg Vial)
 
 - Source: <https://peptidedosages.com/single-peptide-dosages/cjc-1295-no-dac-5-mg-vial-dosage-protocol/>
-- Scraped: 2026-11-30T22:14:57+00:00
+- Scraped: 2026-12-07T22:40:58+00:00
 
 ## Dosing & Reconstitution Guide
 
